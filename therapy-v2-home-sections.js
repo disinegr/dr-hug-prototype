@@ -115,7 +115,7 @@ doctorGrid.innerHTML = Array.from({ length: 6 }, () => `
 const mobileDoctors = window.matchMedia('(max-width: 600px)');
 const doctorSnap = createSoftSnapScroller(doctorGrid, '.doctor-card', () => mobileDoctors.matches);
 doctorGrid.setAttribute('role', 'region');
-doctorGrid.setAttribute('aria-label', 'Врачи — прокрутка по горизонтали');
+doctorGrid.setAttribute('aria-label', 'Команда терапевтического отделения — прокрутка по горизонтали');
 function syncDoctorKeyboardAccess() {
   if (mobileDoctors.matches) doctorGrid.tabIndex = 0;
   else doctorGrid.removeAttribute('tabindex');
