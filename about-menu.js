@@ -1,4 +1,18 @@
 (() => {
+  const departments = document.querySelector('.nav-departments');
+  const therapy = departments?.querySelector('.nav-therapy');
+  if (!departments || !therapy) return;
+  const list = document.createElement('span');
+  list.className = 'nav-departments-list';
+  const variant = document.createElement('a');
+  variant.href = 'departments-v2.html';
+  variant.textContent = 'Вариант 2';
+  if (location.pathname.endsWith('/departments-v2.html')) variant.setAttribute('aria-current', 'page');
+  therapy.replaceWith(list);
+  list.append(therapy, variant);
+})();
+
+(() => {
   const about = document.querySelector('.nav-about');
   if (!about) return;
 
@@ -66,7 +80,7 @@
   const menuGroups = [
     { title: 'Клиника', links: [
       ['О компании', 'about.html'], ['Наши ценности', 'index.html#values'],
-      ['Отделения клиники', 'departments.html'], ['Терапия', 'therapy.html'], ['Стационар', 'inpatient.html'],
+      ['Отделения клиники', 'departments.html'], ['Терапевтическое отделение', 'therapy.html'], ['Вариант 2', 'departments-v2.html'], ['Стационар', 'inpatient.html'],
       ['Наши специалисты', 'specialists.html']
     ] },
     { title: 'Услуги и запись', links: [
@@ -116,6 +130,7 @@
     { title: 'Адреса клиники', href: 'index.html#contacts', keywords: 'контакты москва филевская хорошевское', popular: true },
     { title: 'О компании', href: 'about.html', keywords: 'о нас клиника' },
     { title: 'Отделения клиники', href: 'departments.html', keywords: 'услуги' },
+    { title: 'Отделения клиники — вариант 2', href: 'departments-v2.html', keywords: 'направления услуги' },
     { title: 'Как понять и лечить коллапс трахеи у собак', href: 'article-trachea.html', keywords: 'кашель дыхание собака статья' },
     { title: 'Публикации врача', href: 'doctor.html', keywords: 'кулешов алексей гастроэнтеролог' },
     { title: 'Вакансии', href: 'vacancies.html', keywords: 'работа карьера' }
