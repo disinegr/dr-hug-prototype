@@ -63,10 +63,20 @@
   .department-v2-tile.tile--hero{height:190px}
   .department-v2-tile h2,.department-v2-tile.tile--fifth h2,.department-v2-tile.tile--long h2{font-size:20px}
   .department-v2-tile.tile--hero h2{font-size:27px}
-  .department-v2-tile img,.department-v2-tile.tile--hero img,.department-v2-tile.tile--hero:first-child img,.department-v2-tile.tile--hero:nth-child(2) img,.department-v2-tile.tile--fifth img,.department-v2-tile.tile--quarter img,.department-v2-tile.tile--half img,.department-v2-tile.tile--third img,.department-v2-tile.tile--long img{right:12px;bottom:10px;width:calc(100% - 24px);height:calc(100% - 64px)}
-  .department-v2-tile.tile--long img{height:54%}
-  .department-v2-tile-copy{max-width:66%}
-  .department-v2-tile.tile--long .department-v2-tile-copy{max-width:70%}
+  .department-v2-tile img,.department-v2-tile.tile--hero img,.department-v2-tile.tile--hero:first-child img,.department-v2-tile.tile--hero:nth-child(2) img,.department-v2-tile.tile--fifth img,.department-v2-tile.tile--quarter img,.department-v2-tile.tile--half img,.department-v2-tile.tile--third img,.department-v2-tile.tile--long img{right:10px;bottom:8px;width:60%;height:calc(100% - 16px);object-position:right bottom}
+  .department-v2-tile.tile--hero img,.department-v2-tile.tile--hero:first-child img,.department-v2-tile.tile--hero:nth-child(2) img{width:66%}
+  .department-v2-tile-copy,.department-v2-tile.tile--long .department-v2-tile-copy{max-width:55%}
+  .department-v2-tile h2{overflow-wrap:anywhere;hyphens:auto}
+  .department-v2-tile.tile--half .department-v2-tile-copy{max-width:67%}
+  .department-v2-tile.tile--endocrinology .department-v2-tile-copy{max-width:63%}
+  .department-v2-tile.tile--half h2{font-size:clamp(16px,4.7vw,20px)}
+  .department-v2-tile.tile--dentistry img{transform:none}
+  .department-v2-tile.tile--quarter.tile--icu img{right:4px;bottom:4px;width:62%;height:calc(100% - 8px)}
+  .department-v2-tile.tile--fifth.tile--dietetics img{right:28px}
+  .department-v2-tile.tile--fifth.tile--endocrinology img{right:0}
+  .department-v2-tile.tile--fifth.tile--dentistry img{right:24px}
+  .department-v2-tile.tile--third.tile--imaging img{right:0;width:78%;transform:scale(1.16);transform-origin:right bottom}
+  .department-v2-tile.tile--third.tile--laboratory img{right:22px;width:76%}
   .department-v2-tile.tile--long h2{font-size:18px}
   .departments-v2-page .site-footer{margin-top:48px}
 }
