@@ -18,7 +18,6 @@
 .department-v2-tile h2{color:var(--ink);font-size:21px;font-weight:700;line-height:1.2;overflow-wrap:normal}
 .department-v2-tile img{position:absolute;right:16px;bottom:12px;z-index:1;width:calc(100% - 32px);height:calc(100% - 76px);object-fit:contain;object-position:center bottom;filter:drop-shadow(0 10px 10px #43485518)}
 .department-v2-tile.tile--hero{grid-column:span 10;height:280px;padding:32px}
-.department-v2-tile.tile--hero h2{font-size:34px}
 .department-v2-tile.tile--hero img{right:32px;bottom:18px;width:52%;height:88%}
 .department-v2-tile.tile--hero:first-child img{right:38px;width:50%;height:85%}
 .department-v2-tile.tile--hero:nth-child(2) img{right:40px;bottom:20px;width:60%;height:91%}
@@ -27,14 +26,12 @@
 .department-v2-tile.tile--half{grid-column:span 10;height:250px}
 .department-v2-tile.tile--half img{right:20px;bottom:10px;width:58%;height:90%}
 .department-v2-tile.tile--fifth{grid-column:span 4;height:210px;padding:20px}
-.department-v2-tile.tile--fifth h2{font-size:19px}
 .department-v2-tile.tile--fifth img{right:12px;bottom:10px;width:calc(100% - 24px);height:66%}
 .department-v2-tile.tile--dietetics img{height:75%}
 .department-v2-tile.tile--dentistry img{transform:translateX(14px)}
 .department-v2-tile.tile--third{grid-column:span 7;height:220px}
 .department-v2-tile.tile--third:nth-last-child(2){grid-column:span 6}
 .department-v2-tile.tile--third img{right:18px;bottom:12px;width:60%;height:82%}
-.department-v2-tile.tile--long h2{font-size:19px}
 .department-v2-tile.tile--long .department-v2-tile-copy{max-width:87%}
 .department-v2-tile.tile--long img{width:calc(100% - 28px);height:58%}
 .department-v2-tile{transition:transform .2s ease,box-shadow .2s ease}
@@ -46,8 +43,7 @@
   .department-v2-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
   .department-v2-tile,.department-v2-tile.tile--hero,.department-v2-tile.tile--quarter,.department-v2-tile.tile--half,.department-v2-tile.tile--fifth,.department-v2-tile.tile--third,.department-v2-tile.tile--third:nth-last-child(2){grid-column:span 1;height:210px;padding:24px}
   .department-v2-tile.tile--hero{height:250px}
-  .department-v2-tile h2,.department-v2-tile.tile--fifth h2,.department-v2-tile.tile--long h2{font-size:23px}
-  .department-v2-tile.tile--hero h2{font-size:30px}
+  .department-v2-tile h2{font-size:23px}
   .department-v2-tile img,.department-v2-tile.tile--fifth img,.department-v2-tile.tile--quarter img,.department-v2-tile.tile--half img,.department-v2-tile.tile--third img,.department-v2-tile.tile--hero img,.department-v2-tile.tile--hero:first-child img,.department-v2-tile.tile--hero:nth-child(2) img,.department-v2-tile.tile--long img{right:16px;bottom:12px;width:56%;height:calc(100% - 24px)}
   .department-v2-tile.tile--quarter.tile--long img{height:62%}
   .department-v2-tile.tile--third.tile--imaging img{right:6px;bottom:6px;width:64%;height:calc(100% - 12px)}
@@ -60,15 +56,13 @@
   .department-v2-grid{grid-template-columns:1fr;gap:12px}
   .department-v2-tile,.department-v2-tile.tile--hero,.department-v2-tile.tile--quarter,.department-v2-tile.tile--half,.department-v2-tile.tile--fifth,.department-v2-tile.tile--third,.department-v2-tile.tile--third:nth-last-child(2),.department-v2-tile.tile--third:last-child{grid-column:1;height:158px;padding:20px;border-radius:18px}
   .department-v2-tile.tile--hero{height:190px}
-  .department-v2-tile h2,.department-v2-tile.tile--fifth h2,.department-v2-tile.tile--long h2{font-size:20px}
-  .department-v2-tile.tile--hero h2{font-size:27px}
+  .department-v2-tile h2{font-size:20px}
   .department-v2-tile img,.department-v2-tile.tile--hero img,.department-v2-tile.tile--hero:first-child img,.department-v2-tile.tile--hero:nth-child(2) img,.department-v2-tile.tile--fifth img,.department-v2-tile.tile--quarter img,.department-v2-tile.tile--half img,.department-v2-tile.tile--third img,.department-v2-tile.tile--long img{right:10px;bottom:8px;width:60%;height:calc(100% - 16px);object-position:right bottom}
   .department-v2-tile.tile--hero img,.department-v2-tile.tile--hero:first-child img,.department-v2-tile.tile--hero:nth-child(2) img{width:66%}
   .department-v2-tile-copy,.department-v2-tile.tile--long .department-v2-tile-copy{max-width:55%}
   .department-v2-tile h2{overflow-wrap:anywhere;hyphens:auto}
   .department-v2-tile.tile--half .department-v2-tile-copy{max-width:67%}
   .department-v2-tile.tile--endocrinology .department-v2-tile-copy{max-width:63%}
-  .department-v2-tile.tile--half h2{font-size:clamp(16px,4.7vw,20px)}
   .department-v2-tile.tile--dentistry img{transform:none}
   .department-v2-tile.tile--quarter.tile--icu img{right:4px;bottom:4px;width:62%;height:calc(100% - 8px)}
   .department-v2-tile.tile--fifth.tile--dietetics img{right:28px}
@@ -76,14 +70,11 @@
   .department-v2-tile.tile--fifth.tile--dentistry img{right:24px}
   .department-v2-tile.tile--third.tile--imaging img{right:0;width:78%;transform:scale(1.16);transform-origin:right bottom}
   .department-v2-tile.tile--third.tile--laboratory img{right:22px;width:76%}
-  .department-v2-tile.tile--long h2{font-size:18px}
   .departments-v2-page .site-footer{margin-top:48px}
 }
 @media(max-width:360px){
   .departments-v2-page .site-shell{width:calc(100% - 32px);margin:16px auto}
   .department-v2-tile,.department-v2-tile.tile--hero,.department-v2-tile.tile--quarter,.department-v2-tile.tile--half,.department-v2-tile.tile--fifth,.department-v2-tile.tile--third,.department-v2-tile.tile--third:nth-last-child(2),.department-v2-tile.tile--third:last-child{padding:16px}
-  .department-v2-tile h2,.department-v2-tile.tile--fifth h2{font-size:18px}
-  .department-v2-tile.tile--hero h2{font-size:24px}
-  .department-v2-tile.tile--long h2{font-size:17px}
+  .department-v2-tile h2{font-size:18px}
 }
 @media(prefers-reduced-motion:reduce){.department-v2-tile{transition:none}}

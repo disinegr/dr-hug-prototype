@@ -8,9 +8,13 @@
 .therapy-v2-hero-copy h1{font-size:42px;line-height:1.15}
 .therapy-v2-hero-copy h2{font-size:25px;line-height:1.25;color:var(--pink)}
 .therapy-v2-hero-copy p{color:var(--muted);font-size:18px;line-height:1.45}
-.therapy-v2-hero-art{position:relative;display:grid;place-items:center;background:#ede1da}
-.therapy-v2-hero-art::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 10% 5%,rgba(255,255,255,.55),transparent 44%),radial-gradient(circle at 95% 100%,rgba(255,255,255,.4),transparent 48%)}
-.therapy-v2-hero-art img{position:relative;width:min(84%,430px);height:88%;object-fit:contain;filter:drop-shadow(0 16px 18px rgba(67,72,85,.12))}
+.therapy-v2-hero-art{position:relative;background:#e4e0df}
+.therapy-v2-hero-art .therapy-v2-hero-photo{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:cover;object-position:center;filter:none}
+.therapy-v2-hero-art .therapy-v2-hero-photo[hidden]{display:none}
+.therapy-v2-hero-switcher{position:absolute;z-index:2;top:16px;right:16px;display:flex;gap:4px;padding:4px;border-radius:999px;background:rgba(255,255,255,.94);box-shadow:0 4px 16px rgba(67,72,85,.12)}
+.therapy-v2-hero-switcher button{display:grid;place-items:center;width:36px;height:36px;padding:0;border:0;border-radius:50%;background:transparent;color:var(--ink);font-family:inherit;font-size:15px;font-weight:700;line-height:1;cursor:pointer}
+.therapy-v2-hero-switcher button[aria-pressed="true"]{background:var(--pink);color:#fff}
+.therapy-v2-hero-switcher button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .therapy-v2-hero-actions{grid-column:1/-1;display:grid;gap:16px}
 .therapy-v2-hero-actions .button{width:100%;min-height:64px}
 .therapy-v2-section{margin-top:96px}
@@ -100,3 +104,6 @@
   .therapy-v2-benefits article{flex-basis:clamp(205px,calc(40vw + 74px),260px)}
 }
 @media(max-width:360px){.therapy-v2-cta h2{font-size:18px;line-height:1.3;overflow-wrap:anywhere}}
+@media(min-width:769px) and (max-width:850px){.therapy-v2-hero-art .therapy-v2-hero-photo{object-fit:contain}}
+@media(max-width:768px){.therapy-v2-hero-art{height:clamp(300px,100vw,540px)}}
+@media(max-width:480px){.therapy-v2-hero-switcher{top:12px;right:12px}.therapy-v2-hero-switcher button{width:32px;height:32px}}

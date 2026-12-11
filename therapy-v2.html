@@ -47,7 +47,14 @@
           <p>Терапевтическое отделение — основа клинической медицины Dr.Hug. Именно здесь начинается диагностический поиск, определяется тактика лечения и дальнейший маршрут пациента.</p>
           <p>От профилактического осмотра до лечения сложных заболеваний. Помогаем сохранить здоровье и качество жизни вашего питомца.</p>
         </div>
-        <div class="therapy-v2-hero-art"><img src="assets/department-therapy.png" alt="Ветеринарный набор со стетоскопом" width="1200" height="1200"></div>
+        <div class="therapy-v2-hero-art" aria-label="Фотографии терапевтического отделения">
+          <img class="therapy-v2-hero-photo" src="assets/therapy-v2-hero-exam-wide.jpg" alt="Ветеринарный врач осматривает собаку со стетоскопом" width="1448" height="1086" data-photo="1" fetchpriority="high">
+          <img class="therapy-v2-hero-photo" src="assets/therapy-v2-hero-portrait-wide.jpg" alt="Ветеринарный врач рядом с собакой" width="1448" height="1086" data-photo="2" hidden>
+          <div class="therapy-v2-hero-switcher" role="group" aria-label="Выбрать фотографию">
+            <button type="button" data-photo="1" aria-label="Показать фото 1" aria-pressed="true">1</button>
+            <button type="button" data-photo="2" aria-label="Показать фото 2" aria-pressed="false">2</button>
+          </div>
+        </div>
         <div class="therapy-v2-hero-actions"><a class="button button-primary" href="tel:+74997282888">Записаться на приём</a><a class="button button-outline" href="#therapy-v2-services">Услуги отделения</a></div>
       </section>
 
@@ -143,6 +150,7 @@
   <script src="departments.js"></script>
   <script src="therapy-v2-home-sections.js"></script>
   <script src="therapy-v2-benefits.js"></script>
+  <script src="therapy-v2-hero-gallery.js"></script>
   <script src="sale-modal.js"></script>
   <script src="about-menu.js"></script>
   <script src="chat.js"></script>
