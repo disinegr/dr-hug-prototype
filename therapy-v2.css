@@ -32,11 +32,15 @@
 .therapy-v2-approach .button,.therapy-v2-cta .button{background:#fff;color:var(--ink)}
 .therapy-v2-services{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
 .therapy-v2-services .therapy-v2-service-card{position:relative;grid-column:span 2;min-width:0;height:330px;overflow:hidden;border-radius:22px;background:var(--figma-brand-colors-third-blush)}
+.therapy-v2-services .therapy-v2-service-card{cursor:pointer;transition:transform .2s ease,box-shadow .2s ease}
+@media(hover:hover){.therapy-v2-services .therapy-v2-service-card:hover{z-index:2;transform:translateY(-3px);box-shadow:0 12px 30px #43485518}}
 .therapy-v2-services .service--planned,.therapy-v2-services .service--followup{grid-column:span 3}
 .therapy-v2-services .service--planned{background:var(--figma-brand-colors-third-sage)}
 .therapy-v2-services .service--diagnostic{background:var(--figma-brand-colors-third-blue-gray)}
 .therapy-v2-services .service--followup{background:var(--figma-brand-colors-third-golden-sand)}
 /* Previous service-card backgrounds: default linear-gradient(#ffffffb3,#ffffffb3) over third-blush; planned linear-gradient(#ffffff99,#ffffff99) over third-sage; diagnostic linear-gradient(#ffffffbf,#ffffffbf) over third-blue-gray; followup secondary-soft-ivory. */
+.therapy-v2-services .therapy-v2-service-link{position:absolute;inset:0;z-index:2;border-radius:inherit}
+.therapy-v2-services .therapy-v2-service-card:focus-within{outline:3px solid var(--pink);outline-offset:4px}
 .therapy-v2-services .therapy-v2-service-card>div{position:relative;z-index:1;padding:22px 24px}
 .therapy-v2-services h3{font-size:var(--figma-responsive-font-sizes-title-size);line-height:1.4}
 .therapy-v2-services p{max-width:36ch;margin-top:8px;color:color-mix(in srgb,var(--figma-semantic-content-secondary) 28%,var(--figma-semantic-content-primary));font-size:var(--figma-responsive-font-sizes-body-size);line-height:1.4}
@@ -45,6 +49,10 @@
 .therapy-v2-section-head{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:28px}
 .therapy-v2-section-head a{color:var(--pink);font-weight:700;white-space:nowrap}
 .therapy-v2-section-head a:hover{text-decoration:underline}
+.therapy-v2-articles-heading{gap:20px;margin-bottom:28px}
+.therapy-v2-articles-heading a{white-space:nowrap}
+@media(max-width:600px){.therapy-v2-articles-heading{align-items:flex-start;flex-wrap:wrap;gap:12px;margin-bottom:16px}.therapy-v2-articles-heading h2{width:100%}.therapy-v2-articles-heading a{margin-left:auto}}
+@media(prefers-reduced-motion:reduce){.therapy-v2-services .therapy-v2-service-card{transition:none}}
 .therapy-v2-doctor-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .therapy-v2-doctor-card{display:flex;flex-direction:column;min-width:0;overflow:hidden;border-radius:24px;background:#fff}
 .therapy-v2-doctor-photo{height:310px;overflow:hidden;background:#d9c8c0}
@@ -68,12 +76,6 @@
 .therapy-v2-price-content>a{justify-self:start;margin-top:20px;color:var(--pink);font-weight:700}
 .therapy-v2-price-content>a:hover{text-decoration:underline}
 .therapy-v2-price-card summary:focus-visible,.therapy-v2-doctor-details a:focus-visible,.therapy-v2-section-head a:focus-visible{outline:2px solid var(--pink);outline-offset:4px}
-.therapy-v2-faq details{margin-bottom:16px;padding:24px 28px;border-radius:24px;background:#fff}
-.therapy-v2-faq summary{display:flex;align-items:center;justify-content:space-between;gap:20px;list-style:none;cursor:pointer;font-size:24px;font-weight:700}
-.therapy-v2-faq summary::-webkit-details-marker{display:none}
-.therapy-v2-faq summary::after{content:"+";display:grid;place-items:center;flex:none;width:38px;height:38px;border:1px solid #e6e9ed;border-radius:12px;color:var(--pink);font-size:29px;font-weight:500;line-height:1}
-.therapy-v2-faq details[open] summary::after{content:"−"}
-.therapy-v2-faq details p{max-width:950px;margin-top:14px;color:var(--muted)}
 .therapy-v2-cta{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.75fr);gap:16px;min-height:389px;overflow:hidden;padding:24px;border-radius:24px;background:linear-gradient(105deg,#4696ff 0%,#63a6ff 55%,#80b7ff 100%);color:#fff}
 .therapy-v2-cta-pattern{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.4;pointer-events:none}
 .therapy-v2-cta-content{position:relative;z-index:1;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:24px;min-width:0}
@@ -88,7 +90,7 @@
 .therapy-v2-page .site-footer{margin-top:96px}
 @media(max-width:1024px){.therapy-v2-hero-copy,.therapy-v2-hero-art{height:470px}.therapy-v2-hero-copy h1{font-size:36px}.therapy-v2-hero-copy h2{font-size:22px}.therapy-v2-hero-copy p{font-size:var(--figma-responsive-font-sizes-body-size)}.therapy-v2-benefits{grid-template-columns:repeat(2,minmax(0,1fr))}.therapy-v2-benefits article{min-height:0}.therapy-v2-section{margin-top:80px}}
 @media(max-width:768px){.therapy-v2-hero{grid-template-columns:1fr;gap:16px}.therapy-v2-hero-copy{height:auto}.therapy-v2-hero-art{height:360px}.therapy-v2-hero-actions{grid-column:auto}.therapy-v2-approach,.therapy-v2-cta{grid-template-columns:1fr;min-height:0}.therapy-v2-cta{background:radial-gradient(ellipse 85% 70% at 50% 100%,#a6ceff 0%,#63a6ff 55%,#4696ff 100%)}.therapy-v2-cta-media{height:clamp(190px,48vw,360px);align-self:auto}.therapy-v2-cta-media img{right:50%;bottom:-24px;width:auto;height:calc(100% + 24px);max-width:100%;max-height:none;transform:translateX(50%);object-position:center bottom}.therapy-v2-doctor-photo{height:260px}.therapy-v2-doctor-details h3{font-size:22px}.therapy-v2-doctor-details p{font-size:16px}.therapy-v2-price-card summary{font-size:23px}}
-@media(max-width:600px){.therapy-v2-main{margin-top:32px}.therapy-v2-breadcrumbs{margin-bottom:24px;font-size:12px}.therapy-v2-hero-copy{padding:24px}.therapy-v2-hero-copy h1{font-size:30px}.therapy-v2-hero-copy h2{font-size:21px}.therapy-v2-hero-art{height:280px}.therapy-v2-section{margin-top:64px}.therapy-v2-section>h2{margin-bottom:20px}.therapy-v2-benefits,.therapy-v2-services,.therapy-v2-doctor-grid{grid-template-columns:1fr;gap:16px}.therapy-v2-section-head{margin-bottom:20px}.therapy-v2-section-head a{font-size:var(--figma-responsive-font-sizes-button-size)}.therapy-v2-benefits article{padding:20px}.therapy-v2-benefits img{width:80px;height:80px}.therapy-v2-services article>div{padding:20px}.therapy-v2-doctor-photo{height:280px}.therapy-v2-doctor-details{min-height:0;padding:20px}.therapy-v2-price-card{padding:18px;margin-bottom:14px;border-radius:18px}.therapy-v2-price-card summary{font-size:20px}.therapy-v2-price-card summary img{width:26px;height:26px}.therapy-v2-price-row{font-size:15px}.therapy-v2-faq details{padding:18px}.therapy-v2-faq summary{font-size:19px}.therapy-v2-page .site-footer{margin-top:64px}}
+@media(max-width:600px){.therapy-v2-main{margin-top:32px}.therapy-v2-breadcrumbs{margin-bottom:24px;font-size:12px}.therapy-v2-hero-copy{padding:24px}.therapy-v2-hero-copy h1{font-size:30px}.therapy-v2-hero-copy h2{font-size:21px}.therapy-v2-hero-art{height:280px}.therapy-v2-section{margin-top:64px}.therapy-v2-section>h2{margin-bottom:20px}.therapy-v2-benefits,.therapy-v2-services,.therapy-v2-doctor-grid{grid-template-columns:1fr;gap:16px}.therapy-v2-section-head{margin-bottom:20px}.therapy-v2-section-head a{font-size:var(--figma-responsive-font-sizes-button-size)}.therapy-v2-benefits article{padding:20px}.therapy-v2-benefits img{width:80px;height:80px}.therapy-v2-services article>div{padding:20px}.therapy-v2-doctor-photo{height:280px}.therapy-v2-doctor-details{min-height:0;padding:20px}.therapy-v2-price-card{padding:18px;margin-bottom:14px;border-radius:18px}.therapy-v2-price-card summary{font-size:20px}.therapy-v2-price-card summary img{width:26px;height:26px}.therapy-v2-price-row{font-size:15px}.therapy-v2-page .site-footer{margin-top:64px}}
 @media(max-width:480px){.therapy-v2-hero-actions .button,.therapy-v2-approach .button,.therapy-v2-cta .button{width:100%}.therapy-v2-hero-actions .button{min-height:56px}.therapy-v2-cta-media{height:clamp(260px,75vw,360px)}.therapy-v2-hero-copy h1{font-size:27px}}
 @media(max-width:360px){.therapy-v2-hero-copy{padding:20px}.therapy-v2-hero-copy h1{font-size:24px}.therapy-v2-price-row{flex-direction:column;gap:4px}}
 
@@ -96,6 +98,7 @@
   .therapy-v2-benefits{grid-template-columns:repeat(4,minmax(0,1fr))}
   .therapy-v2-benefits article{padding:18px}
   .therapy-v2-services .therapy-v2-service-card{height:310px}
+  .therapy-v2-services .service--followup>img{height:calc(63% - 16px)}
 }
 @media(max-width:768px){
   .therapy-v2-page .doctors .section-head{align-items:flex-start;flex-direction:column;gap:8px}
@@ -116,9 +119,12 @@
   .therapy-v2-services{grid-template-columns:repeat(2,minmax(0,1fr))}
   .therapy-v2-services .therapy-v2-service-card{grid-column:span 1}
   .therapy-v2-services .therapy-v2-service-card>img{height:calc(68% - 16px)}
-  .therapy-v2-services .service--followup>img{height:calc(61% - 16px)}
+  .therapy-v2-services .service--followup>img{height:calc(58% - 16px)}
   .therapy-v2-services .service--planned>.service-planned-desktop{display:none}
   .therapy-v2-services .service--planned>.service-planned-tablet{display:block}
+}
+@media(min-width:601px) and (max-width:725px){
+  .therapy-v2-services .service--followup>img{height:calc(51% - 16px)}
 }
 @media(max-width:768px){
   .therapy-v2-services .service--followup>.service-followup-desktop{display:none}

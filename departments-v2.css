@@ -34,6 +34,7 @@
 .department-v2-tile.tile--third img{right:18px;bottom:12px;width:60%;height:82%}
 .department-v2-tile.tile--long .department-v2-tile-copy{max-width:87%}
 .department-v2-tile.tile--long img{width:calc(100% - 28px);height:58%}
+.department-v2-tile[id]{scroll-margin-top:120px}
 .department-v2-tile{transition:transform .2s ease,box-shadow .2s ease}
 .department-v2-tile:hover{transform:translateY(-3px);box-shadow:0 12px 30px #43485518}
 .department-v2-tile[href]:focus-visible{outline:2px solid var(--pink);outline-offset:3px}

@@ -13,7 +13,7 @@
   <link rel="stylesheet" href="fields.css">
   <link rel="stylesheet" href="chat.css">
   <link rel="stylesheet" href="sale-modal.css">
-  <link rel="stylesheet" href="faq-sheet.css">
+  <link rel="stylesheet" href="articles.css">
   <link rel="stylesheet" href="therapy-v2.css">
 </head>
 <body class="therapy-v2-page">
@@ -34,12 +34,12 @@
         <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-controls="main-navigation" aria-expanded="false"><span class="menu-lines" aria-hidden="true"></span></button>
       </div>
       <nav class="nav" id="main-navigation" aria-label="Основная навигация">
-        <span class="nav-about"><button class="nav-about-trigger" type="button" aria-controls="about-submenu" aria-expanded="false">О нас <img src="assets/down.svg" alt=""></button><span class="nav-about-list" id="about-submenu"><a href="about.html">О компании</a><a href="index.html#values">Наши ценности</a><span>Документы</span><span>Лицензии</span></span></span><span class="nav-departments"><a href="departments.html">Отделения клиники <img src="assets/down.svg" alt=""></a><a class="nav-therapy" href="therapy-v2.html" aria-current="page">Терапевтическое отделение</a></span><a href="prices.html">Цены</a><a href="specialists.html">Наши специалисты</a><a href="useful.html">Полезное</a><a href="404.html">Школа Dr.Hug</a><a href="vacancies.html">Вакансии</a><a href="index.html#contacts">Контакты</a>
+        <span class="nav-about"><button class="nav-about-trigger" type="button" aria-controls="about-submenu" aria-expanded="false">О нас <img src="assets/down.svg" alt=""></button><span class="nav-about-list" id="about-submenu"><a href="about.html">О компании</a><a href="index.html#values">Наши ценности</a><span>Документы</span><span>Лицензии</span></span></span><span class="nav-departments"><a href="departments.html">Направления <img src="assets/down.svg" alt=""></a><a class="nav-therapy" href="therapy-v2.html" aria-current="page">Терапевтическое отделение</a></span><a href="prices.html">Цены</a><a href="specialists.html">Наши специалисты</a><a href="useful.html">Полезное</a><a href="404.html">Школа Dr.Hug</a><a href="vacancies.html">Вакансии</a><a href="index.html#contacts">Контакты</a>
       </nav>
     </header>
 
     <main class="therapy-v2-main">
-      <nav class="therapy-v2-breadcrumbs" aria-label="Навигационная цепочка"><a href="index.html">Главная</a><span aria-hidden="true">›</span><a href="departments-v2.html">Отделения клиники</a><span aria-current="page"><span aria-hidden="true">›&nbsp;</span>Терапевтическое отделение</span></nav>
+      <nav class="therapy-v2-breadcrumbs" aria-label="Навигационная цепочка"><a href="index.html">Главная</a><span aria-hidden="true">›</span><a href="departments.html">Направления</a><span aria-current="page"><span aria-hidden="true">›&nbsp;</span>Терапевтическое отделение</span></nav>
 
       <section class="therapy-v2-hero" aria-labelledby="therapy-v2-title">
         <div class="therapy-v2-hero-copy">
@@ -58,8 +58,7 @@
         <div class="therapy-v2-hero-actions"><a class="button button-primary" href="tel:+74997282888">Записаться на приём</a><a class="button button-outline" href="#therapy-v2-services">Услуги отделения</a></div>
       </section>
 
-      <section class="therapy-v2-section" aria-labelledby="therapy-v2-benefits-title">
-        <h2 id="therapy-v2-benefits-title">Наши преимущества</h2>
+      <section class="therapy-v2-section" aria-label="Преимущества терапии">
         <div class="therapy-v2-benefits">
           <article><h3>Обоснованная диагностика</h3><p>Только необходимые исследования по медицинским показаниям.</p></article>
           <article><h3>Доказательная медицина</h3><p>Современные подходы к диагностике и лечению.</p></article>
@@ -74,13 +73,12 @@
         <div class="therapy-v2-cta-media" aria-hidden="true"><picture><source media="(max-width:480px)" srcset="assets/therapy-v2-approach-solo-v3.png"><source media="(min-width:769px) and (max-width:1024px)" srcset="assets/therapy-v2-approach-solo-v5.png"><img src="assets/therapy-v2-approach-team-v3.png" alt="" loading="lazy" decoding="async" width="1312" height="1199"></picture></div>
       </section>
 
-      <section class="therapy-v2-section" id="therapy-v2-services" aria-labelledby="therapy-v2-services-title">
-        <h2 id="therapy-v2-services-title">Чем мы помогаем</h2>
+      <section class="therapy-v2-section" id="therapy-v2-services" aria-label="Услуги терапии">
         <div class="therapy-v2-services">
           <article class="therapy-v2-service-card service--planned"><div><h3>Плановый приём</h3><p>Консультации, профилактика и вакцинация.</p></div><img class="service-planned-desktop" src="assets/therapy-v2-service-planned-v4.png" alt="Две собаки рядом с картой профилактического осмотра" loading="lazy" decoding="async"><img class="service-planned-tablet" src="assets/therapy-v2-service-planned-tablet-v1.png" alt="Собака рядом с картой планового осмотра и стетоскопом" loading="lazy" decoding="async"><img class="service-planned-mobile" src="assets/therapy-v2-service-planned-mobile-v10.png" alt="Бигль рядом с белыми ветеринарными книгами и стетоскопом" loading="lazy" decoding="async"></article>
-          <article class="therapy-v2-service-card service--emergency"><div><h3>Экстренный <span class="service-title-second-line">приём</span></h3><p>Помощь, когда нельзя ждать.</p></div><img src="assets/therapy-v2-service-emergency-v3.png" alt="Французский бульдог рядом с ветеринарной аптечкой" loading="lazy" decoding="async"></article>
+          <article class="therapy-v2-service-card service--emergency"><div><h3>Экстренный <span class="service-title-second-line">приём</span></h3><p>Помощь, когда нельзя ждать.</p></div><img src="assets/therapy-v2-service-emergency-v3.png" alt="Французский бульдог рядом с ветеринарной аптечкой" loading="lazy" decoding="async"><a class="therapy-v2-service-link" href="emergency.html" aria-label="Подробнее об экстренном приёме"></a></article>
           <article class="therapy-v2-service-card service--diagnostic"><div><h3>Диагностический приём</h3><p>Ищем причину заболевания.</p></div><img src="assets/therapy-v2-service-diagnostic-v3.png" alt="Кошка рядом с полноразмерным аппаратом УЗИ" loading="lazy" decoding="async"></article>
-          <article class="therapy-v2-service-card service--followup"><div><h3>Диспансерное наблюдение</h3><p>Контролируем состояние и корректируем лечение.</p></div><img class="service-followup-desktop" src="assets/therapy-v2-service-followup-desktop-v5.png" alt="Чёрная собака и рыжий кот рядом с монитором состояния" loading="lazy" decoding="async"><img class="service-followup-mobile" src="assets/department-v2-cardiology-prop.webp" alt="Собака рядом с монитором состояния" loading="lazy" decoding="async"></article>
+          <article class="therapy-v2-service-card service--followup"><div><h3>Чекапы для ваших питомцев</h3><p>Контролируем состояние и корректируем лечение.</p></div><img class="service-followup-desktop" src="assets/therapy-v2-service-followup-desktop-v5.png" alt="Чёрная собака и рыжий кот рядом с монитором состояния" loading="lazy" decoding="async"><img class="service-followup-mobile" src="assets/department-v2-cardiology-prop.webp" alt="Собака рядом с монитором состояния" loading="lazy" decoding="async"></article>
         </div>
       </section>
 
@@ -135,7 +133,18 @@
         </div>
       </section>
 
-      <section class="section faq" id="faq"><div class="section-head"><h2>Частые вопросы</h2></div><div id="faq-list"></div></section>
+      <section class="therapy-v2-section therapy-v2-articles" id="articles" aria-labelledby="therapy-v2-articles-title">
+        <div class="section-head therapy-v2-articles-heading">
+          <h2 id="therapy-v2-articles-title">Ветеринарная медицина простыми словами</h2>
+          <a href="articles.html">Все статьи <span aria-hidden="true">›</span></a>
+        </div>
+        <div class="articles-grid" aria-label="Статьи о ветеринарной медицине">
+          <a class="articles-card articles-card-trachea" href="article-trachea.html"><div class="articles-card-copy"><h2>Как понять и лечить коллапс трахеи у собак</h2><p>Признаки коллапса трахеи, методы диагностики и варианты помощи собакам с затрудненным дыханием.</p></div><img src="assets/articles-trachea.png" alt="" loading="lazy"></a>
+          <article class="articles-card articles-card-medicine"><div class="articles-card-copy"><h2>Медицина</h2><p>Надежная защита от опасных инфекций. Используем современные и безопасные вакцины для собак и кошек.</p></div><img src="assets/articles-vaccine.png" alt="" loading="lazy"></article>
+          <article class="articles-card articles-card-checkup"><div class="articles-card-copy"><h2>Профилактический осмотр</h2><p>Диагностика и лечение острых и хронических заболеваний собак и кошек с индивидуальным подбором терапии.</p></div><img src="assets/articles-checkup.png" alt="" loading="lazy"></article>
+          <article class="articles-card articles-card-lab"><div class="articles-card-copy"><h2>Лабораторная диагностика</h2><p>Анализы крови и другие исследования с быстрыми результатами для точной постановки диагноза.</p></div><img src="assets/articles-lab.png" alt="" loading="lazy"></article>
+        </div>
+      </section>
 
       <section class="therapy-v2-section therapy-v2-cta" aria-labelledby="therapy-v2-cta-title">
         <img class="therapy-v2-cta-pattern" src="assets/inpatient-banner-pattern-figma.png" alt="" aria-hidden="true" loading="lazy">

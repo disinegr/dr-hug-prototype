@@ -1,15 +1,52 @@
+const clinicDirections = [
+  ["Терапия", "therapy-v2.html"],
+  ["Хирургия", "departments.html#direction-surgery"],
+  ["Ортопедия", "departments.html#direction-orthopedics"],
+  ["Эндоскопия", "departments.html#direction-endoscopy"],
+  ["Реанимация и интенсивная терапия", "inpatient.html"],
+  ["Анестезиология", "departments.html#direction-anesthesiology"],
+  ["Гастроэнтерология", "departments.html#direction-gastroenterology"],
+  ["Нефрология", "departments.html#direction-nephrology"],
+  ["Неврология", "departments.html#direction-neurology"],
+  ["Дерматология", "departments.html#direction-dermatology"],
+  ["Диетология", "departments.html#direction-dietetics"],
+  ["Поведенческая медицина", "departments.html#direction-behavioral-medicine"],
+  ["Пульмонология", "departments.html#direction-pulmonology"],
+  ["Офтальмология", "departments.html#direction-ophthalmology"],
+  ["Онкология", "departments.html#direction-oncology"],
+  ["Эндокринология", "departments.html#direction-endocrinology"],
+  ["Стоматология", "departments.html#direction-dentistry"],
+  ["Кардиология", "departments.html#direction-cardiology"],
+  ["Визуальная диагностика", "departments.html#direction-imaging"],
+  ["Лаборатория", "departments.html#direction-laboratory"],
+  ["Вакцинация и чипирование", "departments.html#direction-vaccination"],
+];
+
 (() => {
   const departments = document.querySelector('.nav-departments');
-  const therapy = departments?.querySelector('.nav-therapy');
-  if (!departments || !therapy) return;
+  if (!departments) return;
+  const oldLink = departments.querySelector('.nav-therapy');
   const list = document.createElement('span');
   list.className = 'nav-departments-list';
-  const variant = document.createElement('a');
-  variant.href = 'departments-v2.html';
-  variant.textContent = 'Вариант 2';
-  if (location.pathname.endsWith('/departments-v2.html')) variant.setAttribute('aria-current', 'page');
-  therapy.replaceWith(list);
-  list.append(therapy, variant);
+  list.setAttribute('aria-label', 'Направления клиники');
+  const longDirectionTitles = new Set([
+    'Реанимация и интенсивная терапия',
+    'Поведенческая медицина',
+    'Визуальная диагностика',
+    'Вакцинация и чипирование',
+  ]);
+  const dropdownDirections = [
+    ...clinicDirections.filter(([title]) => !longDirectionTitles.has(title)),
+    ...clinicDirections.filter(([title]) => longDirectionTitles.has(title)).sort((a, b) => a[0].length - b[0].length),
+  ];
+  dropdownDirections.forEach(([title, href]) => {
+    const link = document.createElement('a');
+    link.href = href;
+    link.textContent = title;
+    list.append(link);
+  });
+  if (oldLink) oldLink.replaceWith(list);
+  else departments.append(list);
 })();
 
 (() => {
@@ -80,9 +117,10 @@
   const menuGroups = [
     { title: 'Клиника', links: [
       ['О компании', 'about.html'], ['Наши ценности', 'index.html#values'],
-      ['Отделения клиники', 'departments.html'], ['Терапевтическое отделение', 'therapy.html'], ['Вариант 2', 'departments-v2.html'], ['Стационар', 'inpatient.html'],
+      ['Направления', 'departments.html'],
       ['Наши специалисты', 'specialists.html']
     ] },
+    { title: 'Направления', links: clinicDirections },
     { title: 'Услуги и запись', links: [
       ['Цены', 'prices.html'], ['Записаться на приём', 'tel:+74997282888'],
       ['Врачи', 'specialists.html'], ['Контакты', 'index.html#contacts'],
@@ -122,15 +160,14 @@
   navigation.insertBefore(menuGrid, navigation.querySelector('.header-top'));
 
   const searchItems = [
-    { title: 'Терапия', href: 'therapy.html', keywords: 'лечение прием врач', popular: true },
+    { title: 'Терапия', href: 'therapy-v2.html', keywords: 'лечение прием врач', popular: true },
     { title: 'Стационар', href: 'inpatient.html', keywords: 'круглосуточное наблюдение лечение уход питомцы' },
     { title: 'Цены на услуги', href: 'prices.html', keywords: 'стоимость прайс', popular: true },
     { title: 'Наши специалисты', href: 'specialists.html', keywords: 'врачи доктор кулешов', popular: true },
     { title: 'Статьи', href: 'articles.html', keywords: 'полезное материалы', popular: true },
     { title: 'Адреса клиники', href: 'index.html#contacts', keywords: 'контакты москва филевская хорошевское', popular: true },
     { title: 'О компании', href: 'about.html', keywords: 'о нас клиника' },
-    { title: 'Отделения клиники', href: 'departments.html', keywords: 'услуги' },
-    { title: 'Отделения клиники — вариант 2', href: 'departments-v2.html', keywords: 'направления услуги' },
+    { title: 'Направления', href: 'departments.html', keywords: 'отделения клиники услуги' },
     { title: 'Как понять и лечить коллапс трахеи у собак', href: 'article-trachea.html', keywords: 'кашель дыхание собака статья' },
     { title: 'Публикации врача', href: 'doctor.html', keywords: 'кулешов алексей гастроэнтеролог' },
     { title: 'Вакансии', href: 'vacancies.html', keywords: 'работа карьера' }
