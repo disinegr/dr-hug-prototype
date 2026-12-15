@@ -51,7 +51,8 @@
 .therapy-v2-section-head a:hover{text-decoration:underline}
 .therapy-v2-articles-heading{gap:20px;margin-bottom:28px}
 .therapy-v2-articles-heading a{white-space:nowrap}
-@media(max-width:600px){.therapy-v2-articles-heading{align-items:flex-start;flex-wrap:wrap;gap:12px;margin-bottom:16px}.therapy-v2-articles-heading h2{width:100%}.therapy-v2-articles-heading a{margin-left:auto}}
+@media(min-width:601px) and (max-width:800px){.therapy-v2-articles-title-end{white-space:nowrap}}
+@media(max-width:600px){.therapy-v2-articles-heading{align-items:flex-start;flex-direction:column;justify-content:flex-start;gap:12px;margin-bottom:16px}.therapy-v2-articles-heading a{align-self:flex-start;margin-left:0}}
 @media(prefers-reduced-motion:reduce){.therapy-v2-services .therapy-v2-service-card{transition:none}}
 .therapy-v2-doctor-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .therapy-v2-doctor-card{display:flex;flex-direction:column;min-width:0;overflow:hidden;border-radius:24px;background:#fff}

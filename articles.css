@@ -1,12 +1,23 @@
 .articles-main{margin-top:42px}
 .articles-main h1{margin:32px 0 24px;font-size:42px;line-height:1.3;font-weight:700}
+.articles-search.field-search{display:flex;align-items:center;gap:10px;width:100%;height:52px;margin-bottom:32px;padding:0 16px}
+.articles-search input{flex:1;min-width:0;width:100%;height:100%;padding:0;border:0;outline:0;background:transparent;color:var(--figma-semantic-content-primary);font:500 var(--field-control-font-size)/1.4 Muller,Arial,sans-serif}
+.articles-search input::placeholder{color:var(--figma-semantic-content-secondary);opacity:1}
+.articles-empty{margin-top:24px;padding:24px;border-radius:24px;background:#fff;color:var(--muted)}
+.articles-grid:not(.articles-grid--rail)>.articles-card[hidden],.articles-empty[hidden]{display:none}
 .articles-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.articles-card{position:relative;display:flex;align-items:flex-start;gap:16px;min-width:0;min-height:306px;padding:24px;overflow:hidden;border-radius:24px;background:var(--article-bg);isolation:isolate;color:var(--ink)}
+.articles-card{position:relative;display:flex;align-items:flex-start;gap:16px;min-width:0;padding:24px;overflow:hidden;border-radius:24px;background:var(--article-bg);isolation:isolate;color:var(--ink)}
 .articles-card::before{position:absolute;inset:0;z-index:-1;background:url('assets/articles-shape.png') center/cover no-repeat;content:""}
 .articles-card-copy{display:flex;flex:1;flex-direction:column;gap:16px;min-width:0}
 .articles-card h2{font-size:28px;line-height:1.4;font-weight:700}
 .articles-card p{color:var(--muted);font-size:18px;font-weight:500;line-height:1.4}
-.articles-card>img{display:block;flex:0 0 258px;width:258px;height:258px;max-width:46%;object-fit:contain}
+.articles-card>img{display:block;flex:0 0 140px;width:140px;height:140px;max-width:46%;align-self:center;object-fit:contain}
+.articles-grid--rail{display:flex;align-items:stretch;gap:16px;min-width:0;width:100%;padding:4px 0 16px;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch;cursor:grab}
+.articles-grid--rail::-webkit-scrollbar{display:none}
+.articles-grid--rail.is-dragging{cursor:grabbing;user-select:none}
+.articles-grid--rail.is-dragging .articles-card{pointer-events:none}
+.articles-grid--rail>.articles-card{flex:0 0 min(50vw,560px);order:initial}
+.articles-grid--rail:focus-visible{outline:2px solid var(--pink);outline-offset:3px}
 .articles-card-trachea{--article-bg:#efd8c9}
 .articles-card-medicine{--article-bg:#ede1da}
 .articles-card-checkup{--article-bg:#c9d1c6}
@@ -16,10 +27,10 @@ a.articles-card:focus-visible{outline:3px solid var(--pink);outline-offset:4px}
 .articles-page .site-footer{margin-top:100px}
 @media(max-width:1199px){
   .articles-grid{gap:16px}
-  .articles-card{min-height:300px}
   .articles-card h2{font-size:26px}
   .articles-card p{font-size:16px}
-  .articles-card>img{flex-basis:46%;width:46%;height:auto;aspect-ratio:1}
+  .articles-card>img{flex-basis:min(29.5%,165px);width:min(29.5%,165px);height:auto;aspect-ratio:1}
+  .articles-grid--rail>.articles-card{flex-basis:min(48vw,470px)}
   .articles-page .site-footer{margin-top:72px}
 }
 @media(max-width:800px){
@@ -28,16 +39,25 @@ a.articles-card:focus-visible{outline:3px solid var(--pink);outline-offset:4px}
   .articles-card{flex-direction:column;gap:12px;min-height:0;padding:20px}
   .articles-card-copy{flex:none;gap:12px}
   .articles-card h2{font-size:24px}
-  .articles-card>img{order:-1;flex:none;width:124px;max-width:none;height:124px}
+  .articles-card>img{order:-1;flex:none;width:99px;max-width:none;height:99px;align-self:flex-start}
+  .articles-grid--rail>.articles-card{flex-basis:min(72vw,360px)}
   .articles-page .site-footer{margin-top:64px}
+}
+@media(min-width:601px) and (max-width:800px){
+  .articles-grid:not(.articles-grid--rail){grid-template-columns:1fr}
+  .articles-card>img{width:136px;height:136px}
+  .articles-grid--rail>.articles-card{flex-basis:min(48vw,360px)}
 }
 @media(max-width:600px){
   .articles-main{margin-top:48px}
   .articles-main h1{margin:24px 0;font-size:28px}
+  .articles-search.field-search{height:48px;margin-bottom:24px}
   .articles-grid{grid-template-columns:1fr;gap:16px}
+  .articles-grid--rail{align-items:stretch}
   .articles-card{padding:16px;border-radius:16px}
   .articles-card h2{font-size:22px}
   .articles-card>img{width:112px;height:112px}
+  .articles-grid--rail>.articles-card{flex-basis:min(86vw,340px)}
   .articles-card-checkup{order:2}
   .articles-card-medicine{order:3}
   .articles-card-lab{order:4}
@@ -48,4 +68,6 @@ a.articles-card:focus-visible{outline:3px solid var(--pink);outline-offset:4px}
   .articles-card h2{font-size:20px}
   .articles-card p{font-size:15px}
   .articles-card>img{width:90px;height:90px}
+  .articles-grid--rail>.articles-card{flex-basis:min(84vw,280px)}
 }
+@media(prefers-reduced-motion:reduce){.articles-grid--rail>.articles-card{transition:none}}
